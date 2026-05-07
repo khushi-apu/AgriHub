@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+        <nav class="bg-green-500 px-6 py-4 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-white">
+            AgriHub 🌾
+        </div>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex gap-6 text-white font-medium">
+
+            <li class="bg-gray-800 px-4 py-2 rounded-lg">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="guides.html">Guides</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="crops.html">Crops</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="pest.html">Pest Control</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Button -->
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600">
+            Get Advice
+        </button>
+
+    </nav>
+
+<section class="bg-gray-100 font-sans">
+
+  <div class="max-w-6xl mx-auto py-10 px-4">
+
+    <!-- Title -->
+    <h1 class="text-4xl font-bold text-center text-gray-800 mb-8">
+      🌾 Agro Learning Hub
+    </h1>
+
+    <!-- Tabs -->
+    <div class="bg-gray-200 rounded-xl flex justify-center gap-6 py-3 mb-10">
+      <button class="bg-green-600 text-white px-6 py-2 rounded-lg">All Guides</button>
+      <button class="text-gray-700 hover:text-green-600">Rice</button>
+      <button class="text-gray-700 hover:text-green-600">Vegetables</button>
+      <button class="text-gray-700 hover:text-green-600">Organic</button>
+    </div>
+
+    <!-- Card -->
+    <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col md:flex-row">
+
+      <!-- Image -->
+      <div class="md:w-1/2">
+        <img 
+          src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9"
+          class="w-full h-full object-cover"
+          alt="Rice Farming"
+        >
+      </div>
+
+      <!-- Content -->
+      <div class="md:w-1/2 p-8">
+
+        <h2 class="text-2xl font-bold text-gray-800 mb-3">
+          Rice Cultivation (Boro Season)
+        </h2>
+
+        <p class="text-gray-600 mb-6">
+          Step-by-step guide for high-yield winter rice farming with modern techniques.
+        </p>
+
+        <!-- Steps Timeline -->
+        <div class="relative space-y-6">
+
+          <!-- vertical line -->
+          <div class="absolute left-4 top-0 w-1 h-full bg-green-300"></div>
+
+          <!-- Step -->
+          <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center z-10">1</div>
+            <p>Seedbed Preparation</p>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center z-10">2</div>
+            <p>Transplanting Seedlings</p>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center z-10">3</div>
+            <p>Irrigation Management</p>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center z-10">4</div>
+            <p>Fertilization & Pest Control</p>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-green-600 text-white rounded-full flex items-center justify-center z-10">5</div>
+            <p>Harvesting</p>
+          </div>
+
+        </div>
+
+        <!-- Button -->
+        <button class="mt-8 bg-green-600 text-white px-6 py-2 rounded-lg hover:bg-green-700">
+          Read Full Guide →
+        </button>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+ <footer class="bg-slate-700 text-white py-12">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <!-- Title -->
+            <h2 class="text-3xl font-bold mb-3">
+                AgriHub Industries Ltd.
+            </h2>
+
+            <!-- Copyright -->
+            <p class="text-gray-300 mb-6">
+                Copyright © 2026 - All rights reserved
+            </p>
+
+            <!-- Social Links -->
+            <div class="flex justify-center gap-6 text-lg">
+                <a href="#" class="hover:text-green-400 transition">Facebook</a>
+                <a href="#" class="hover:text-green-400 transition">Youtube</a>
+                <a href="#" class="hover:text-green-400 transition">Twitter</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

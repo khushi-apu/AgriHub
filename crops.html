@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crops</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+   <nav class="bg-green-500 px-6 py-4 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-white">
+            AgriHub 🌾
+        </div>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex gap-6 text-white font-medium">
+
+            <li class="bg-gray-800 px-4 py-2 rounded-lg">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="guides.html">Guides</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="crops.html">Crops</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="pest.html">Pest Control</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Button -->
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600">
+            Get Advice
+        </button>
+
+    </nav>
+
+<!-- SECTION -->
+<section class="bg-gray-100 py-12">
+
+  <div class="max-w-6xl mx-auto px-4">
+
+    <!-- TITLE -->
+    <h1 class="text-4xl font-bold text-center text-gray-700 mb-8">
+      Crop Encyclopedia
+    </h1>
+
+    <!-- SEARCH -->
+    <div class="flex justify-center mb-10">
+      <input 
+        id="searchInput"
+        type="text"
+        placeholder="Search crops (e.g. Wheat, Jute)..."
+        class="w-full max-w-xl px-5 py-3 rounded-xl border border-green-400 focus:outline-none focus:ring-2 focus:ring-green-400"
+      >
+    </div>
+
+    <!-- CARDS -->
+    <div class="grid md:grid-cols-3 gap-8">
+
+  <!-- Wheat -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1529511582893-2d7e684dd128?q=80&w=1033&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Wheat</h2>
+      <p>Winter grain crop</p>
+    </div>
+  </div>
+
+  <!-- Jute -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://plus.unsplash.com/premium_photo-1674624789813-aee3aaa976cb?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Jute</h2>
+      <p>Rainy season fiber crop</p>
+    </div>
+  </div>
+
+  <!-- Potato -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1590165482129-1b8b27698780?q=80&w=327&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Potato</h2>
+      <p>High yield vegetable</p>
+    </div>
+  </div>
+
+  <!-- Rice -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Rice</h2>
+      <p>Staple food crop</p>
+    </div>
+  </div>
+
+  <!-- Corn -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1554402100-8d1d9f3dff80?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Corn</h2>
+      <p>Summer cereal crop</p>
+    </div>
+  </div>
+
+  <!-- Tomato -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://plus.unsplash.com/premium_photo-1661811820259-2575b82101bf?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Tomato</h2>
+      <p>Popular vegetable crop</p>
+    </div>
+  </div>
+
+  <!-- Onion -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8T25pb258ZW58MHx8MHx8fDA%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Onion</h2>
+      <p>Spice & vegetable</p>
+    </div>
+  </div>
+
+  <!-- Sugarcane -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1719424668314-a0def541377b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8U3VnYXJjYW5lfGVufDB8fDB8fHww" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Sugarcane</h2>
+      <p>Cash crop for sugar</p>
+    </div>
+  </div>
+
+  <!-- Mustard -->
+  <div class="crop-card relative rounded-2xl overflow-hidden shadow-lg group">
+    <img src="https://images.unsplash.com/photo-1631678783715-f27855736ed2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8TXVzdGFyZHxlbnwwfHwwfHx8MA%3D%3D" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+    <div class="absolute inset-0 bg-black/50"></div>
+    <div class="absolute inset-0 p-6 text-white flex flex-col justify-end">
+      <h2 class="text-2xl font-bold">Mustard</h2>
+      <p>Oil producing crop</p>
+    </div>
+  </div>
+
+</div>
+
+  </div>
+
+</section>
+
+
+
+<footer class="bg-slate-700 text-white py-12">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <!-- Title -->
+            <h2 class="text-3xl font-bold mb-3">
+                AgriHub Industries Ltd.
+            </h2>
+
+            <!-- Copyright -->
+            <p class="text-gray-300 mb-6">
+                Copyright © 2026 - All rights reserved
+            </p>
+
+            <!-- Social Links -->
+            <div class="flex justify-center gap-6 text-lg">
+                <a href="#" class="hover:text-green-400 transition">Facebook</a>
+                <a href="#" class="hover:text-green-400 transition">Youtube</a>
+                <a href="#" class="hover:text-green-400 transition">Twitter</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+<!-- JS FILE -->
+<script src="/js/script.js"></script>
+
+</body>
+</html>

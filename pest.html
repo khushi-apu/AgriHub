@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+        <nav class="bg-green-500 px-6 py-4 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-white">
+            AgriHub 🌾
+        </div>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex gap-6 text-white font-medium">
+
+            <li class="bg-gray-800 px-4 py-2 rounded-lg">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="guides.html">Guides</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="crops.html">Crops</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="pest.html">Pest Control</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Button -->
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600">
+            Get Advice
+        </button>
+
+    </nav>
+
+    <section class="bg-gray-100 font-sans">
+
+  <div class="max-w-6xl mx-auto py-12 px-4">
+
+    <!-- Title -->
+    <h1 class="text-4xl font-bold text-center text-red-500 mb-12">
+      Integrated Pest Management (IPM)
+    </h1>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-2 gap-8 mb-12">
+
+      <!-- Organic Control -->
+      <div class="bg-white rounded-2xl shadow-md p-8 relative">
+        <div class="absolute left-0 top-0 h-full w-2 bg-green-500 rounded-l-2xl"></div>
+
+        <h2 class="text-2xl font-semibold text-gray-800 mb-4">
+          Organic Control
+        </h2>
+
+        <p class="text-gray-600 mb-4">
+          Eco-friendly ways to manage pests.
+        </p>
+
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li>Use Light Traps.</li>
+          <li>Install Perching spots for birds.</li>
+          <li>Protect beneficial insects like Ladybugs.</li>
+        </ul>
+      </div>
+
+      <!-- Chemical Control -->
+      <div class="bg-white rounded-2xl shadow-md p-8 relative">
+        <div class="absolute left-0 top-0 h-full w-2 bg-red-400 rounded-l-2xl"></div>
+
+        <h2 class="text-2xl font-semibold text-gray-800 mb-4">
+          Chemical Control
+        </h2>
+
+        <p class="text-gray-600 mb-4">
+          Use pesticides carefully when necessary.
+        </p>
+
+        <ul class="list-disc pl-6 text-gray-700 space-y-2">
+          <li>Follow safety guidelines while spraying.</li>
+          <li>Select the correct pesticide.</li>
+          <li>Wear protective gear (Masks/Gloves).</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Table Title -->
+    <h2 class="text-3xl font-bold text-gray-800 mb-6">
+      Common Pests & Remedies
+    </h2>
+
+    <!-- Table -->
+    <div class="overflow-x-auto">
+      <table class="w-full border-collapse rounded-xl overflow-hidden shadow-md">
+
+        <!-- Head -->
+        <thead class="bg-green-500 text-white text-left">
+          <tr>
+            <th class="p-4">Pest Name</th>
+            <th class="p-4">Affected Crop</th>
+            <th class="p-4">Remedy</th>
+          </tr>
+        </thead>
+
+        <!-- Body -->
+        <tbody class="bg-white">
+
+          <tr class="border-b">
+            <td class="p-4 font-semibold">Stem Borer</td>
+            <td class="p-4">Rice</td>
+            <td class="p-4">Light traps, Granular pesticides.</td>
+          </tr>
+
+          <tr class="bg-gray-100 border-b">
+            <td class="p-4 font-semibold">Aphids</td>
+            <td class="p-4">Beans, Bottle Gourd</td>
+            <td class="p-4">Soapy water spray, Neem oil.</td>
+          </tr>
+
+          <tr class="border-b">
+            <td class="p-4 font-semibold">Whiteflies</td>
+            <td class="p-4">Vegetables</td>
+            <td class="p-4">Sticky traps, Neem extract.</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+    </div>
+
+  </div>
+
+</section>
+
+ <footer class="bg-slate-700 text-white py-12">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <!-- Title -->
+            <h2 class="text-3xl font-bold mb-3">
+                AgriHub Industries Ltd.
+            </h2>
+
+            <!-- Copyright -->
+            <p class="text-gray-300 mb-6">
+                Copyright © 2026 - All rights reserved
+            </p>
+
+            <!-- Social Links -->
+            <div class="flex justify-center gap-6 text-lg">
+                <a href="#" class="hover:text-green-400 transition">Facebook</a>
+                <a href="#" class="hover:text-green-400 transition">Youtube</a>
+                <a href="#" class="hover:text-green-400 transition">Twitter</a>
+            </div>
+
+        </div>
+
+    </footer>
+</body>
+</html>

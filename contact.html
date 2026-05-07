@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+        <nav class="bg-green-500 px-6 py-4 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="text-2xl font-bold text-white">
+            AgriHub 🌾
+        </div>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex gap-6 text-white font-medium">
+
+            <li class="bg-gray-800 px-4 py-2 rounded-lg">
+                <a href="index.html">Home</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="guides.html">Guides</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="crops.html">Crops</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="pest.html">Pest Control</a>
+            </li>
+
+            <li class="hover:text-gray-200 cursor-pointer">
+                <a href="contact.html">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- Button -->
+        <button class="bg-blue-500 text-white px-5 py-2 rounded-lg hover:bg-blue-600">
+            Get Advice
+        </button>
+
+    </nav>
+
+
+    <section class="bg-gray-100 font-sans">
+
+  <div class="max-w-6xl mx-auto py-12 px-4">
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- LEFT FORM -->
+      <div class="bg-white p-8 rounded-2xl shadow-md space-y-5">
+
+        <!-- Name -->
+        <div>
+          <label class="block text-gray-700 mb-2">Your Name</label>
+          <input type="text" placeholder="Enter name"
+            class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-green-400 outline-none">
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="block text-gray-700 mb-2">Email</label>
+          <input type="email" placeholder="example@gmail.com"
+            class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-green-400 outline-none">
+        </div>
+
+        <!-- Subject -->
+        <div>
+          <label class="block text-gray-700 mb-2">Subject</label>
+          <select class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-green-400 outline-none">
+            <option>Select Subject</option>
+            <option>Crop Disease</option>
+            <option>Soil Problem</option>
+            <option>Fertilizer Advice</option>
+          </select>
+        </div>
+
+        <!-- File Upload -->
+        <div>
+          <label class="block text-gray-700 mb-2">Attach Image (Optional)</label>
+          <div class="flex items-center gap-3">
+            <label class="bg-gray-700 text-white px-4 py-2 rounded-lg cursor-pointer">
+              CHOOSE FILE
+              <input type="file" class="hidden">
+            </label>
+            <span class="text-gray-500 text-sm">No file chosen</span>
+          </div>
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label class="block text-gray-700 mb-2">Message</label>
+          <textarea rows="4" placeholder="Describe your issue"
+            class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-green-400 outline-none"></textarea>
+        </div>
+
+        <!-- Button -->
+        <button class="w-full bg-green-600 text-white py-3 rounded-lg hover:bg-green-700">
+          Send Message
+        </button>
+
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="flex flex-col justify-center">
+
+        <h1 class="text-5xl font-bold text-gray-700 mb-4">
+          Ask an Expert!
+        </h1>
+
+        <p class="text-gray-600 mb-8">
+          Facing issues with crop diseases or soil health? Send us a message or a photo, and we will provide a solution.
+        </p>
+
+        <!-- Hotline -->
+        <div class="bg-white rounded-2xl shadow-md p-6 flex justify-between items-center mb-6">
+          <div>
+            <p class="text-gray-500">Hotline</p>
+            <h2 class="text-4xl font-bold text-green-500">16123</h2>
+            <p class="text-sm text-gray-500">9 AM - 5 PM</p>
+          </div>
+          <div class="w-10 h-10 border-2 border-blue-500 text-blue-500 flex items-center justify-center rounded-full">
+            i
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="bg-white rounded-2xl shadow-md p-6 flex items-center gap-4">
+          <div class="text-blue-500 text-xl">📧</div>
+          <p class="text-gray-700 font-medium">
+            Email: support@agrihub.bd
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+    </section>
+     <footer class="bg-slate-700 text-white py-12">
+
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <!-- Title -->
+            <h2 class="text-3xl font-bold mb-3">
+                AgriHub Industries Ltd.
+            </h2>
+
+            <!-- Copyright -->
+            <p class="text-gray-300 mb-6">
+                Copyright © 2026 - All rights reserved
+            </p>
+
+            <!-- Social Links -->
+            <div class="flex justify-center gap-6 text-lg">
+                <a href="#" class="hover:text-green-400 transition">Facebook</a>
+                <a href="#" class="hover:text-green-400 transition">Youtube</a>
+                <a href="#" class="hover:text-green-400 transition">Twitter</a>
+            </div>
+
+        </div>
+
+    </footer>
+</body>
+</html>
